@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Message Saver</title>
+  </head>
+  <style>
+     * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction:column;
+      padding: 20px;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      border: 2px solid black;
+      border-radius: 20px;
+      padding: 40px 30px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+      color: black;
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    h3 {
+      font-size: 18px;
+      margin-bottom: 25px;
+      font-weight: 400;
+      color:#333;
+    }
+
+    textarea {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 12px;
+      resize: vertical;
+      font-size: 16px;
+      outline: none;
+      margin-bottom: 25px;
+      background-color: rgba(255, 255, 255, 0.85);
+      color: #333;
+      transition: box-shadow 0.3s ease;
+    }
+
+    textarea:focus {
+      box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+    }
+
+    button {
+      background: #ffffff;
+      color: #007bff;
+      padding: 12px 24px;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #007bff;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 30px 20px;
+      }
+
+      textarea {
+        font-size: 14px;
+      }
+
+      button {
+        font-size: 14px;
+        padding: 10px 20px;
+      }
+    }
+  </style>
+  <body>
+   <div class="container">
+    <h2>Message Saver App</h2>
+    <h3>Enter Your Message</h3>
+    <form action="/send" method="post">
+      <textarea name="message" cols="30" rows="4" placeholder="Write something..." required></textarea><br>
+      <button type="submit">Send And Download</button>
+    </form>
+  </div>
+  </body>
+</html>
